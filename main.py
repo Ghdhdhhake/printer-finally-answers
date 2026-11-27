@@ -2,7 +2,18 @@
 """Entry for make.fun contest "The Printer Finally Answers".
 
 Writes the entry line to entry.txt under MAKEFUN_OUTPUT_DIR (default /output).
-Gate: UTF-8 text, 1-240 characters, single line, not only whitespace.
+
+Gate (from the contest RULES.txt): /output/entry.txt must be UTF-8 text of
+1 to 240 characters, a single line, and not only whitespace. This program
+enforces that gate with asserts before writing, and writes no trailing
+newline.
+
+Why this line fits the brief: the contest asks what the printer would say
+if it finally answered back. The line lets the printer explain itself at
+last -- the infamous last-page jam is not a malfunction but a grievance:
+the last page is the only one anyone ever reads, so the jam is the
+printer's one way of making its human actually feel something. The
+sabotage turns out to be a bid for attention.
 """
 import os
 
